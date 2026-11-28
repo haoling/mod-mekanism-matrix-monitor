@@ -1,0 +1,22 @@
+{
+"block.matrixmonitor.matrix_sender":"マトリクス送信機",
+"block.matrixmonitor.matrix_receiver":"マトリクス受信機",
+"item.matrixmonitor.link_card":"リンクカード",
+"itemGroup.matrixmonitor":"マトリクスモニター",
+"tooltip.matrixmonitor.card_empty":"マトリクス送信機を右クリックで記録し、マトリクス受信機を右クリックでリンク。スニーク+使用で消去。",
+"tooltip.matrixmonitor.card_linked":"リンク先の送信機: %s, %s, %s",
+"message.matrixmonitor.card_set":"送信機 (%s, %s, %s) を記録しました",
+"message.matrixmonitor.card_empty":"このリンクカードには送信機が記録されていません",
+"message.matrixmonitor.card_cleared":"リンクカードを消去しました",
+"message.matrixmonitor.linked":"送信機 (%s, %s, %s) にリンクしました",
+"message.matrixmonitor.sender_ok":"インダクションマトリクスを読み取り中",
+"message.matrixmonitor.sender_no_matrix":"送信機の隣に完成したインダクションマトリクスがありません",
+"message.matrixmonitor.unlinked":"リンクされていません。リンクカードを使ってください。",
+"message.matrixmonitor.offline":"送信機に接続できません（チャンク未ロード、または撤去済み）",
+"message.matrixmonitor.energy":"エネルギー: %s / %s (%s%%)",
+"message.matrixmonitor.rates":"入力量: %s/t  出力量: %s/t  最大転送量: %s/t",
+"message.matrixmonitor.parts":"セル: %s  プロバイダー: %s",
+"display.matrixmonitor.unlinked":"未リンク",
+"display.matrixmonitor.offline":"接続なし",
+"display.matrixmonitor.no_matrix":"マトリクスなし"
+}

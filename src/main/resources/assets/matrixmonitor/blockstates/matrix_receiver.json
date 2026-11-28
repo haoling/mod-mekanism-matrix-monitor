@@ -1,0 +1,5 @@
+{"variants":{
+"facing=north":{"model":"matrixmonitor:block/matrix_receiver"},
+"facing=east":{"model":"matrixmonitor:block/matrix_receiver","y":90},
+"facing=south":{"model":"matrixmonitor:block/matrix_receiver","y":180},
+"facing=west":{"model":"matrixmonitor:block/matrix_receiver","y":270}}}

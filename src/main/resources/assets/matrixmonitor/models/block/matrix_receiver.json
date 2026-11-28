@@ -1,0 +1,1 @@
+{"parent":"minecraft:block/orientable","textures":{"top":"matrixmonitor:block/matrix_receiver_top","side":"matrixmonitor:block/matrix_side","front":"matrixmonitor:block/matrix_receiver_front","particle":"matrixmonitor:block/matrix_side"}}
