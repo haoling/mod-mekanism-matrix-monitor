@@ -1,7 +1,9 @@
 package com.haoling.matrixmonitor;
 
 import mekanism.common.content.matrix.MatrixMultiblockData;
-import mekanism.common.tile.multiblock.TileEntityInductionCasing;
+import mekanism.common.Mekanism;
+import mekanism.common.lib.multiblock.IMultiblockBase;
+import mekanism.common.lib.multiblock.MultiblockData;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.level.Level;
@@ -37,9 +39,10 @@ public class SenderBlockEntity extends BlockEntity {
         for (Direction d : Direction.values()) {
             BlockPos np = pos.relative(d);
             if (!level.isLoaded(np)) continue;
-            if (level.getBlockEntity(np) instanceof TileEntityInductionCasing casing) {
-                MatrixMultiblockData m = casing.getMultiblock();
-                if (m != null && m.isFormed()) {
+            // ケーシング/ポートだけでなく、構造用ガラスなど、マトリクスの外壁になれるブロックも対象
+            if (level.getBlockEntity(np) instanceof IMultiblockBase mb) {
+                MultiblockData md = mb.getMultiblockData(Mekanism.matrixManager);
+                if (md instanceof MatrixMultiblockData m && m.isFormed()) {
                     data = new MatrixData(m.getEnergy(), m.getStorageCap(), m.getLastInput(), m.getLastOutput(),
                             m.getTransferCap(), m.getCellCount(), m.getProviderCount());
                     status = OK;
