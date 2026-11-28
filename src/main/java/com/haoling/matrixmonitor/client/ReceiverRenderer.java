@@ -49,9 +49,9 @@ public class ReceiverRenderer implements BlockEntityRenderer<ReceiverBlockEntity
                 double f = d.fraction();
                 center(buffers, mat, Component.literal(String.format("%.1f%%", f * 100)), -31, 0xFF55FF99);
                 // バー
-                quad(buffers, mat, -32, -21, 32, -11, 0xFF2A332E, -0.01f);
+                quad(buffers, mat, -32, -21, 32, -11, 0xFF2A332E, 0.4f);
                 int color = f < 0.2 ? 0xFFFF5555 : (f < 0.5 ? 0xFFFFAA00 : 0xFF33DD77);
-                if (f > 0) quad(buffers, mat, -31, -20, -31 + (float) (62 * f), -12, color, -0.02f);
+                if (f > 0) quad(buffers, mat, -31, -20, -31 + (float) (62 * f), -12, color, 0.8f);
                 center(buffers, mat, EnergyDisplay.of(d.energy()).getTextComponent(), -6, 0xFFAAFFCC);
                 center(buffers, mat, Component.literal("/ ").append(EnergyDisplay.of(d.max()).getTextComponent()), 4, 0xFF88BBA0);
                 center(buffers, mat, Component.literal("IN ").append(EnergyDisplay.of(d.input()).getTextComponent()).append("/t"), 15, 0xFF55FF55);
@@ -73,7 +73,7 @@ public class ReceiverRenderer implements BlockEntityRenderer<ReceiverBlockEntity
     private void center(MultiBufferSource buffers, Matrix4f baseMat, Component text, float y, int color) {
         int w = font.width(text);
         float k = w > 70 ? 70f / w : 1f;
-        Matrix4f m = new Matrix4f(baseMat).translate(-w * k / 2f, y - 4f * k, -0.05f).scale(k, k, 1f);
+        Matrix4f m = new Matrix4f(baseMat).translate(-w * k / 2f, y - 4f * k, 1.2f).scale(k, k, 1f);
         font.drawInBatch(text, 0, 0, color, false, m, buffers, Font.DisplayMode.NORMAL, 0, FULL_BRIGHT);
     }
 }
