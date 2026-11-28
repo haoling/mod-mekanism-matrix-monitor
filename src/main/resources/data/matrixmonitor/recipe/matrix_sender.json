@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"misc","key":{"S":{"tag":"c:ingots/steel"},"R":{"item":"minecraft:redstone"},"C":{"tag":"c:circuits/advanced"}},"pattern":["SRS","RCR","SRS"],"result":{"count":1,"id":"matrixmonitor:matrix_sender"}}

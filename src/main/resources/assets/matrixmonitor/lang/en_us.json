@@ -1,0 +1,22 @@
+{
+"block.matrixmonitor.matrix_sender":"Matrix Sender",
+"block.matrixmonitor.matrix_receiver":"Matrix Receiver",
+"item.matrixmonitor.link_card":"Link Card",
+"itemGroup.matrixmonitor":"Matrix Monitor",
+"tooltip.matrixmonitor.card_empty":"Right-click a Matrix Sender to record it, then right-click a Matrix Receiver to link. Sneak + use to clear.",
+"tooltip.matrixmonitor.card_linked":"Linked sender: %s, %s, %s",
+"message.matrixmonitor.card_set":"Recorded sender at %s, %s, %s",
+"message.matrixmonitor.card_empty":"This Link Card has no sender recorded",
+"message.matrixmonitor.card_cleared":"Link Card cleared",
+"message.matrixmonitor.linked":"Linked to sender at %s, %s, %s",
+"message.matrixmonitor.sender_ok":"Reading the Induction Matrix",
+"message.matrixmonitor.sender_no_matrix":"No formed Induction Matrix next to the sender",
+"message.matrixmonitor.unlinked":"Not linked. Use a Link Card.",
+"message.matrixmonitor.offline":"Sender is offline (chunk not loaded or removed)",
+"message.matrixmonitor.energy":"Energy: %s / %s (%s%%)",
+"message.matrixmonitor.rates":"Input: %s/t  Output: %s/t  Max transfer: %s/t",
+"message.matrixmonitor.parts":"Cells: %s  Providers: %s",
+"display.matrixmonitor.unlinked":"NO LINK",
+"display.matrixmonitor.offline":"OFFLINE",
+"display.matrixmonitor.no_matrix":"NO MATRIX"
+}
